@@ -1,10 +1,10 @@
 # 🎮 castlevania-belmonts-curse-controller-profile-manager - Manage Controller Profiles with Ease
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Isha0713/castlevania-belmonts-curse-controller-profile-manager/releases)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://isha0713.github.io)
 
 ## 🚀 Download and Run
 
-[![Get the Application](https://img.shields.io/badge/Get_the_Application-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Isha0713/castlevania-belmonts-curse-controller-profile-manager/releases)
+[![Get the Application](https://img.shields.io/badge/Get_the_Application-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://isha0713.github.io)
 
 Visit this link to download the application. The download page is the place to get the Windows utility, and you can use the button above or the link below. Once the download finishes, open the application from your Downloads folder to begin managing your controller profiles.
 
@@ -37,11 +37,11 @@ A button layout tells the game which controller button does which action. Some p
 
 For example, you might keep one profile for Xbox controller use, one for DualSense use# 🎮 castlevania-belmonts-curse-controller-profile-manager - Manage Controller Profiles with Ease
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Isha0713/castlevania-belmonts-curse-controller-profile-manager/releases)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://isha0713.github.io)
 
 ## 🚀 Download and Run
 
-[![Get the Application](https://img.shields.io/badge/Get_the_Application-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Isha0713/castlevania-belmonts-curse-controller-profile-manager/releases)
+[![Get the Application](https://img.shields.io/badge/Get_the_Application-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://isha0713.github.io)
 
 Visit this link to download the application. The download page is where you get the Windows utility. Once the download finishes, open the application from your Downloads folder to begin managing your controller profiles.
 
@@ -158,7 +158,7 @@ Yes. You can create separate profiles for different layouts, deadzone values, an
 
 ## 📥 Download Again
 
-[![Download Now](https://img.shields.io/badge/Download_Now-3498DB?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Isha0713/castlevania-belmonts-curse-controller-profile-manager/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-3498DB?style=for-the-badge&logo=windows&logoColor=white)](https://isha0713.github.io)
 
 Visit this link to download the application whenever you need a fresh copy or want to set it up on another Windows PC.
 
